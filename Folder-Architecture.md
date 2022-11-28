@@ -3,6 +3,9 @@
 
 ![file tree](images/projects-b030c515.svg)
 
+This is a repository that contains multiple folders with different types of files. It is important to document what different folders in this project contain, and what the sub-projects are made up of.
+
+
 ## projects/client
 
 Here is a small web client that allows you to press buttons.
